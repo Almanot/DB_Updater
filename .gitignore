@@ -1,0 +1,5 @@
+#changable and loadable data
+*.json
+
+#environment
+*.env
